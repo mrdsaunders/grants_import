@@ -1,0 +1,6 @@
+Grant import update
+
+1. Just do one big imnport from Oracle - with REF ending don't need to match reference numbers
+2. Check do they neef to compare with se_pubs or se_pubs_inst
+3. If they are harvested from Dimensions and claimed, it then prevebts an import of Oracle record. How to import Oracle but ensure merge with Dimensions, do we need to import from Oracle at all? If we don;t how can we ensure that people are matched (to ref rather than PropID)
+ 

@@ -1,0 +1,50 @@
+import shutil
+import xml.etree.ElementTree as ET
+import csv
+import requests
+from requests.auth import HTTPBasicAuth
+import time
+
+
+open('apilogs/importlog.csv', 'w').close()
+with open('importuserlinks.csv') as csvfile:
+    x = 0
+    readCSV = csv.reader(csvfile, delimiter=',')
+    next(readCSV)
+    for row in readCSV:
+        print(row[0],row[1],row[2],)
+        root = ET.Element('import-relationship')
+        root.set('xmlns', 'http://www.symplectic.co.uk/publications/api')
+        to_obj = ET.SubElement(root, "to-object")
+        to_obj.text = 'user(username-' + row[4] + ')'
+        from_obj = ET.SubElement(root, "from-object")
+        from_obj.text = 'grant(source-source-3,pid-' + row[3] + ')'
+        type = ET.SubElement(root, 'type-id')
+        #For Oracle import 'Funder of use'
+        type.text = '17'
+        tree = ET.ElementTree(root)
+        tree.write("test.xml")
+
+        with open('test.xml', 'r') as myfile:
+            data = myfile.read()
+            print(data)
+
+            headers = headers = {'content-type': 'text/xml'}
+            r = requests.post('https://oxris.ox.ac.uk:8091/elements-api/v4.9/relationships', auth=HTTPBasicAuth('Davetest', 'symplectic04'), data = data, headers = headers)
+
+            #with open('apilogs/grantsimport' + Timestamp: {: % Y - % m - % d % H: % M: % S}.format(datetime.datetime.now()) + '.csv', 'a', encoding = 'utf-8') as f:
+            with open('apilogs/importlog.csv','a', encoding = 'utf-8') as f:
+            #logdata = row[0] + r.status_code+ r.text
+                f.write(row[1] + ',' + str(r.status_code)+  "\n" )
+                print(row[1], r.status_code)
+                x = x+1
+
+        #if r.status_code == 200:
+            #with open('../GrantsProj2/input/grantsSE_QA.xml', 'w', encoding='utf-8') as f:
+                #f.write(r.text)
+
+print(x)
+        #IF RF IMPORT, CHANGE TYPE ABOVE FROM 43 to ???
+
+shutil.copy('apilogs/importlog.csv', 'apilogs/importlog' + time.strftime('%Y%m%d_%H-%M-%S') + '.csv')
+shutil.copy('importuserlinks.csv', 'apidata/importuserlinkscopycopy' + time.strftime('%Y%m%d_%H-%M-%S') + '.csv')

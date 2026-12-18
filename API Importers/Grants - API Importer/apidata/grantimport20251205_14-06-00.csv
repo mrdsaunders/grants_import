@@ -1,0 +1,279 @@
+Oracle Project ID,Customer Order Number,R12AwardTitle,Project Customer,Oracle Reference,Project Start Date,Announced End Date,StartDay,StartMonth,StartYear,EndDay,EndMonth,EndYear
+5724252,INV-004356,Injectable Crosslinked Long-Acting Formulations,Gates Foundation,A5R00150,2024-04-01,2026-10-10,1,4,2024,10,10,2026
+5840245,578828,Utilising AI tools for the rapid design of highly specific binders for lateral flow immunoassays				 ,Engineering and Physical Sciences Research Council,A5R00231,2025-03-01,2025-08-31,1,3,2025,31,8,2025
+5770245,CF-2023-I-2\105,Optimisation of engineered heart tissue scaffold composition				 ,Rosetrees CIO,A5R00310,2025-04-01,2026-09-30,1,4,2025,30,9,2026
+5967247,2025/3597,Towards the Translational Hub for Scalable Innovation in Nanomedicine				 ,Rothschild Foundation,A5R00320,2025-01-27,2033-01-26,27,1,2025,26,1,2033
+5836245,,Novo Nordisk Prize 2023				 ,Novo Nordisk Foundation,A5R00350,2023-04-21,2030-04-20,21,4,2023,20,4,2030
+5858245,101210452,Thermally-Activated Delayed Fluorescence Nanoparticle Assemblies for Photodynamic Therapy				 ,European Commission,A5R00370,2025-08-01,2027-07-31,1,8,2025,31,7,2027
+5863247,101208836,"Fusogenic-Reactor-Based Lateral Flow Assay for Extraction-free, Multiplexed Viral RNA Detection				 ",European Commission,A5R00380,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5961250,RPG-2025-084,Elephant Memory: More-than-human histories and heritage in South Sudan,Leverhulme Trust,ABR00150,2025-10-01,2029-03-31,1,10,2025,31,3,2029
+5931250,UKRI2054,The Dynamic Drivers of Flood Risk				 ,UK Research and Innovation,ACR01251,2025-10-01,2028-09-30,1,10,2025,30,9,2028
+5742248,RC-2021-076,Leverhulme Centre for Nature Recovery - Y25-26,Leverhulme Trust,ACR01523,2022-06-01,2026-05-31,1,6,2022,31,5,2026
+5760246,RC-2021-076,Leverhulme Centre for Nature Recovery - Y26-27,Leverhulme Trust,ACR01524,2022-06-01,2027-05-31,1,6,2022,31,5,2027
+5986257,UKRI2200 524396101,Hyper-Arid Rain Ecogeomorphology (HARE):desert grass impacts on aeolian sediment transport andprotodune dynamics				 ,Natural Environment Research Council,ACR01880,2025-06-30,2026-01-30,30,6,2025,30,1,2026
+5882250,ECF-2025-117,Lady Doctors': Women remaking medicine in colonial and postcolonial Africa.,Leverhulme Trust,AER01770,2026-02-01,2029-01-31,1,2,2026,31,1,2029
+5723247,GAT 4052,Migration and technical skills in the UK: building the evidence base,Gatsby Charitable Foundation,AER01780,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5976250,MAIN-2024-10195,Ending Migrant Destitution,Trust for London,AER01810,2025-10-01,2028-09-30,1,10,2025,30,9,2028
+5863246,101205182,Resilience of global electricity networks in a changing climate				 ,European Commission,AFR02210,2025-08-01,2028-01-31,1,8,2025,31,1,2028
+5697243,RPG-2024-342,"AI, Remote Sensing and Forest Resilience to Climate: Insights for Public Health",Leverhulme Trust,AFR02230,2025-10-01,2029-09-30,1,10,2025,30,9,2029
+5742246,NE/Z50385X/1,Maximising UK adaptation to climate change hub,Natural Environment Research Council,AFR02280,2024-05-01,2027-11-30,1,5,2024,30,11,2027
+5751245,Proj 8050297/Contract 8578123,System mapping of the power sector transition in China				 ,Quadrature Climate Foundation,AFR02290,2024-10-01,2025-07-31,1,10,2024,31,7,2025
+5918245,ECR2025019,Understanding Willingness to Accept Technology-enabled Energy-Sufficiency behaviours				 ,UK Research and Innovation,AFR02300,2025-10-01,2026-06-30,1,10,2025,30,6,2026
+5988246,,Step Forward: Leading by example to reduce carbon emissions				 ,Askehave Climate Foundation,AFR02320,2025-04-01,2030-04-01,1,4,2025,1,4,2030
+5740245,EP/Y008693/1,Establishing the Accessible Computational Regimes for Biomolecular Simulations at Exascale.,Engineering and Physical Sciences Research Council,ALR03211,2024-02-01,2024-11-30,1,2,2024,30,11,2024
+5720247,183402,Neuroimmune Interactions during Fibromyalgia Syndrome Flare Episodes (NI-FMS)				 ,American Fibromyalgia Syndrome Association,ALR03530,2025-04-01,2026-10-31,1,4,2025,31,10,2026
+5750246,MR/X50291 / LSTM: 100482.R.142,Tropical Infectious Disease Consortium (TIDC) - Impact Accelerator Account (IAA)				 ,Medical Research Council,ALR03540,2025-05-05,2026-05-04,5,5,2025,4,5,2026
+5805245,101165048,Mechanism and Evolution of Viral Usage of Glycans vs. Proteins as Receptors				 ,European Commission,ALR03550,2025-06-01,2030-05-31,1,6,2025,31,5,2030
+5948248,UKRI2045,Mapping Spatiotemporal Glycoprotein Interactions in Cells,UK Research and Innovation,ALR03560,2025-10-01,2028-09-30,1,10,2025,30,9,2028
+5844245,REF-SRG25-03,Ageing Signatures Across Organs and Cell Types: Sex-Specific Differences Impact on Immune Senescence.,British Society for Research on Ageing,ALR03570,2025-08-01,2026-07-31,1,8,2025,31,7,2026
+5843245,CF 414,A Breakthrough Mass Spectrometry Platform for Exploring Dynamic Cellular Biochemistry,E P A Cephalosporin Fund,ALR03580,2025-08-01,2026-07-31,1,8,2025,31,7,2026
+5903246,RPG-2025-241,Linking cryo-electron tomography and machine learning to study chromatin in situ,Leverhulme Trust,ALR03590,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5991246,RGS\R2\252667,Mechanistic basis for the role of FAM50A in coupling transcription to pre-mRNA splicing				 ,Royal Society,ALR03620,2025-10-01,2026-12-31,1,10,2025,31,12,2026
+5985248,G102759(24091),Primary Immunodeficiency: mechanism and diagnosis via integrative clinical immunogenomics				 ,Wellcome Trust,ALR03650,2021-03-01,2026-08-31,1,3,2021,31,8,2026
+6004247,WT3933727,N8/Bede: AI4Science,Engineering and Physical Sciences Research Council,ALR03680,2025-10-01,2026-03-31,1,10,2025,31,3,2026
+6006253,226669/Z/22/Z,Fc antibody-mediated protective immunity against Plasmodium falciparum malaria in humans,Wellcome Trust,ALR03690,2023-07-01,2031-06-30,1,7,2023,30,6,2031
+5743248,,SNM1A as a potential target in ALT-dependent cancers				 ,Arcobaleno Cancer Trust,ANR02000,2025-07-01,2025-12-31,1,7,2025,31,12,2025
+5974253,RSWVF/25/R2/1016,Integration of Circulating Tumour DNA Analysis with Tumour Immune Biomarkers for Precision Therapy in Patients with Solid Tumours,Royal Society,ANR02020,2025-10-06,2026-10-05,6,10,2025,5,10,2026
+5980254,URF\R\251040,Royal Society URF Renewal,Royal Society,APR00911,2025-10-01,2028-09-30,1,10,2025,30,9,2028
+5724247,,NPY signaling following treatment with receptor Y5 antagonists in a rat model of Chronic Heart Failure (CHF),Physiological Society,AVR03780,2025-06-19,2026-06-18,19,6,2025,18,6,2026
+5758245,,Reducing the toxicity of propionyl-CoA in propionic acidemia: a case for revising dietary supplementation guidelines				 ,Propionic Acidemia Foundation,AVR03820,2025-07-01,2026-06-30,1,7,2025,30,6,2026
+5792245,FCiências.ID  VAT number 51418,The cAMP-cytoskeleton hub – elucidating the networks that connect signaling and stability to boost CFTR rescue				 ,Italian Cystic Fibrosis Research Foundation,AVR03840,2025-01-01,2025-08-31,1,1,2025,31,8,2025
+5927256,SRF\R1\251041,Mapping Sympathetic Neural Networks				 ,Royal Society,AVR03860,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5968249,RGS\R2\252295,Probing deep brain circuits for long-term learning				 ,Royal Society,AVR03870,2025-11-01,2026-10-31,1,11,2025,31,10,2026
+5968246,ARUK-PPG2024-030,Elucidating novel mechanisms of Alzheimer’s disease in human oligodendrocytes				 ,Alzheimer’s Research UK,AVR03890,2025-11-01,2026-10-31,1,11,2025,31,10,2026
+5994261,101201582,Sympathetic Neural Networks protecting against Obesity,European Commission,AVR03910,2026-01-01,2030-12-31,1,1,2026,31,12,2030
+5982249,RF-2025-230\2,Mapping sympathetic neurons with advanced imaging techniques,Leverhulme Trust,AVR03920,2026-05-01,2028-04-30,1,5,2026,30,4,2028
+5746246,101202686,"Old Books, New Worlds: early modern English printed drama in Australian and New Zealand libraries",European Commission,AXR01230,2026-07-01,2028-06-30,1,7,2026,30,6,2028
+5999253,IF25\100903,Theatre without Borders: Transnational Theatrical Cultures in Caroline England,British Academy,AXR01240,2026-03-01,2028-02-29,1,3,2026,29,2,2028
+5877246,RF-2025-562\1,"Energies of Empire: Detectives, Spies, Ghosts and Aliens in the Victorian World",Leverhulme Trust,AXR01250,2025-09-01,2026-08-31,1,9,2025,31,8,2026
+5877250,ECF-2025-419,"Unaligned Forms: Modernist Poetry and Risk in Cold War India, 1947-1991				 ",Leverhulme Trust,AXR01260,2025-10-01,2028-09-30,1,10,2025,30,9,2028
+5882249,EM-2025-033\1,A Biography of Judith Shakespeare				 ,Leverhulme Trust,AXR01270,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5743245,KENN 24 25 08,Discretionary Fund 2025/2026				 ,Kennedy Trust for Rheumatology Research,AZR03530,2025-10-01,2026-07-31,1,10,2025,31,7,2026
+5746245,KENN 24 25 05,Dissecting the Role of KRT17-Expressing Fibroblasts in Immuno-Mechanobiology in the Pathogenesis of Anterior Uveitis				 ,Kennedy Trust for Rheumatology Research,AZR03540,2025-10-01,2030-09-30,1,10,2025,30,9,2030
+5800245,KENN 24 25 09,KTRR SRF Microbiome Sciences-bridging support				 ,Kennedy Trust for Rheumatology Research,AZR03550,2025-08-01,2026-07-31,1,8,2025,31,7,2026
+5834245,KENN 24 25 06,Microbial metabolite sensing: identification of new immunoregulatory checkpoints’s that control tolerance,Kennedy Trust for Rheumatology Research,AZR03560,2025-10-01,2030-09-30,1,10,2025,30,9,2030
+5939251,,DECONVOLUTION OF KYNURENINE PATHWAY METABOLITE FUNCTION IN LEUCOCYTE PHENOTYPES				 ,Epsom Medical Research,AZR03570,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5986245,Seedcorn2025\100138,Please use AZT00230,Rosetrees CIO,AZR03590,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5989246,DRCPFA-Nov24/100007,T cells under pressure,Cancer Research UK,AZR03610,2025-07-01,2030-06-30,1,7,2025,30,6,2030
+5995255,"23322, 1006528",ARCADIA MoleculAR And CellulAr Definition of Remission in Childhood and Adult Inflammatory Arthritis,Versus Arthritis,AZR03620,2025-11-01,2030-10-31,1,11,2025,31,10,2030
+5765245,PA6177,Defining viral and human determinants of Dengue virus susceptibility				 ,Wellcome Trust,B9R06490,2024-09-09,2032-09-08,9,9,2024,8,9,2032
+5816245,101190839,Risk stratified care to reduce antibiotic use and AMR transmission in African hospitals				 ,European Commission,B9R06510,2025-07-01,2030-06-30,1,7,2025,30,6,2030
+5901245,,Generating and Showcasing AutoMated tool for Antifungal resistance Surveillance System				 ,Medical Research Council,B9R06520,2025-09-30,2026-09-30,30,9,2025,30,9,2026
+5930245,101201550,"Combining transmission models to understand how co-infections of NTDs, malaria, HIV and TB affect the disease progression and elimination in Africa",European Commission,B9R06530,2025-10-01,2030-09-30,1,10,2025,30,9,2030
+5951258,INV-086331,"MAPPING RESEARCH COLLABORATION NETWORKS AND FUNDING: UNITING RESEARCHERS, REGULATORS AND FUNDERS AGAINST SUBSTANDARD AND FALSIFIED MEDICINES IN AFRICA",Gates Foundation,B9R06540,2025-10-01,2026-05-31,1,10,2025,31,5,2026
+5742245,EP/X024695/2,Who are the humans behind Human Rights? A Sociology of Human Rights in Eastern Europe and Russia				 ,UK Research and Innovation/ European Research Council,BAR01140,2024-10-01,2027-09-30,1,10,2024,30,9,2027
+5980255,SRG2425\252012,Preventing AI Discrimination by Governing Data,British Academy,BAR01200,2025-08-31,2027-01-30,31,8,2025,30,1,2027
+5724245,PFSS25\250023,Everyday Security Practices in a Rising Crime Setting: The Case of Neoliberal Chile,British Academy,BAR01240,2025-10-06,2028-10-05,6,10,2025,5,10,2028
+5730245,PFSS25\250026,"Custodial Citizenship and Parental Imprisonment: British Muslim children’s experiences of inequality, identity and belonging",British Academy,BAR01250,2025-09-01,2028-08-31,1,9,2025,31,8,2028
+5732247,121369,Private International Law’s Role in the British Empire’s Legal Infrastructure,Leverhulme Trust,BAR01260,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5724251,121339,"The Labour of Prevention: Counterterrorism, Gender and the Participation Agenda",Leverhulme Trust,BAR01270,2025-09-01,2026-12-31,1,9,2025,31,12,2026
+5847246,ECF-2025-320,Lock them up and throw away the key? Analysing the principles and practices of extra-judicial confinement in counterterrorism,Leverhulme Trust,BAR01280,2025-09-01,2028-08-31,1,9,2025,31,8,2028
+5876248,RPG-2025-113,Tibetan Law: the socio-historic exploration of a unique legal system				 ,Leverhulme Trust,BAR01290,2025-10-01,2028-09-30,1,10,2025,30,9,2028
+5978246,SRG25\251429,Why Don’t They Offend? Exploring the Impact of Perceived Agency and Inequality on the Decision to Stay Crime-Free in Southeast Asia,British Academy,BAR01300,2026-01-01,2027-02-28,1,1,2026,28,2,2027
+5756245,,CRIS Cancer - Clinical Career Fellow Award				 ,CRIS Cancer Foundation,BBR00340,2025-07-01,2029-06-30,1,7,2025,30,6,2029
+5749251,866400,"Ordering, Constructing, Empowering: Fragments of the Roman Republican Antiquarians (FRRAnt)",European Commission,BER00780,2024-10-01,2027-04-30,1,10,2024,30,4,2027
+5724246,UKRI495,Towards a CCP in Data-driven Continuum Mechanics,Science and Technology Facilities Council,BKR02910,2025-01-01,2026-08-31,1,1,2025,31,8,2026
+5967252,CDF\R1\251198,Mathematical and data-driven modelling in biology: From single cells to population dynamics,Royal Society,BKR02930,2025-10-01,2029-11-09,1,10,2025,9,11,2029
+5959249,URF\R1\221398,Finite elements for geometry.,Royal Society,BKR02950,2025-09-01,2027-09-30,1,9,2025,30,9,2027
+5961249,SFI-MPS-PP-00012621-05,Simons Collaboration on Probabilistic Paths to Quantum Field Theory,Simons Foundation,BKR02970,2025-09-01,2029-08-31,1,9,2025,31,8,2029
+5821245,URF\R1\191617,URF 2019 - Quantum simulation algorithms and verification for emerging quantum computers				 ,Royal Society,BLR04130,2024-10-01,2025-09-30,1,10,2024,30,9,2025
+5790245,URF\R\241038,Organising Principles in Out-of-Equilibrium Quantum Matter				 ,Royal Society,BLR04140,2025-01-01,2027-12-31,1,1,2025,31,12,2027
+5971249,URF\R1\241195,(SSV) Systems Semantics and Verification,Royal Society,BLR04180,2025-09-01,2032-12-31,1,9,2025,31,12,2032
+5971247,101223042,Algorithmics of Stochastic Principal-Agent Coordination,European Commission,BLR04210,2026-01-01,2030-12-31,1,1,2026,31,12,2030
+5824245,EP/Z000386/1,MARS: Minimizing Antibiotic-induced Resistant Superinfections				 ,UK Research and Innovation/ European Research Council,BVR03000,2025-01-01,2029-12-31,1,1,2025,31,12,2029
+5842245,TP11671 / OTAR3095,NeuroImmune: An integrated approach to understand immune responses across neurodegenerative diseases				 ,Wellcome Trust Sanger Institute,BVR03060,2025-06-16,2029-06-15,16,6,2025,15,6,2029
+5939248,101199768,A Metabolic Theory of Microbial Ecology,European Commission,BVR03070,2025-10-01,2030-09-30,1,10,2025,30,9,2030
+5991247,RF 330,Genome Editing Initiative,Edward Penley Abraham Research Fund,BVR03080,2025-07-01,2027-06-30,1,7,2025,30,6,2027
+5861245,,The NPC1-PMCA2 complex regulation and its impact on Niemann-Pick disease type C,Ara Parseghian Medical Research Foundation,BWR01790,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5941246,,The interaction between amyloid-beta and tau in spatial disorientation,Alzheimer’s Research UK,BWR01800,2025-09-01,2029-08-31,1,9,2025,31,8,2029
+5964257,8841532,Repurposing miglustat as a treatment for neurodegenerative CLN5 Disease,LifeArc,BWR01810,2025-06-01,2027-05-31,1,6,2025,31,5,2027
+5987245,UKRI2330,Epidemiology and Aetiology of Endometrial and Ovarian Cancer Morphomolecular Subtypes				 ,UK Research and Innovation,BXR01710,2025-10-01,2029-09-30,1,10,2025,30,9,2029
+5721245,MR/Z506485/1,THRIVING Food Futures (Transdisciplinary Health Research to Identify Viable Interventions for Netzero Goals: food futures),UK Research and Innovation,BZR06730,2025-02-13,2030-02-12,13,2,2025,12,2,2030
+6007253,PWFO/RA/SG/7010/10393,A retrospective cohort study using the OpenSAFELY platform to determine risk factors associated with mortality in patients with Learning disability and Epilepsy.,Baily Thomas Charitable Fund,BZR06990,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5722254,D-04,Management of choking in people living with Motor Neurone Disease: a co-designed evidence-based algorithm,Motor Neurone Disease Association,BZR07100,2025-02-01,2028-01-31,1,2,2025,31,1,2028
+5729248,ES/Z502959/1,"Optimizing Data Professional Success: Identifying Skills, Career Trajectories, and Training Requirements for Enhanced Data Service Delivery",Economic and Social Research Council,BZR07120,2024-06-01,2025-03-31,1,6,2024,31,3,2025
+5761245,25/0006845,Comparing the Effects of Antidiabetic Medications on Depression: Network meta-analysis				 ,Diabetes UK,BZR07150,2025-07-01,2026-10-25,1,7,2025,25,10,2026
+5754248,MR/Z506291/1 Ref R131286.,Interdisciplinary Systematic Review: mechanistic evidence and epistemic justice (Philosophy of Masks),UK Research and Innovation,BZR07170,2025-01-16,2027-01-15,16,1,2025,15,1,2027
+5857250,HDRUK2025.0298,“Inflammation and Immunity Driver  Programme”		 ,Health Data Research UK,BZR07240,2024-09-01,2025-03-31,1,9,2024,31,3,2025
+5980248,HDRUK2025.0298,Inflammation and Immunity Research Driver Programme				 ,Health Data Research UK,BZR07241,2025-04-01,2029-03-31,1,4,2025,31,3,2029
+5862248,,"""Factors contributing to antibiotic resistance in women who experience  multiple UTIs""				 ",The Urology Foundation,BZR07250,2025-10-01,2027-03-31,1,10,2025,31,3,2027
+5892249,APP44166,"Actionable Performance Intelligence towards Health and Care Systems for People, Planet, and Prosperity - HealthIntelAct				 ",UK Research and Innovation/ Marie Sklodowska Curie Actions,BZR07300,2025-10-01,2029-09-30,1,10,2025,30,9,2029
+6009247,,The Digital Facsimile in AI-enabled Access and Triage: implications for (in)equity and digital health capital,Foundation for the Sociology of Health and Illness,BZR07440,2025-11-01,2026-10-31,1,11,2025,31,10,2026
+5724250,ECF-2025-280,Relational Fiction(s): Lessons from the Contemporary Italian Novel,Leverhulme Trust,CAR01020,2025-09-01,2028-08-31,1,9,2025,31,8,2028
+5886245,,The World Brain. A Cultural History.				 ,Leverhulme Trust,CAR01030,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5885247,RF-2025-507\11,Following Kafka: From the Holocaust to Postcolonialism to a Posthuman Future				 ,Leverhulme Trust,CAR01040,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5931245,SRG25\250713,Mapping Italian Literary Cafés (1720-present)				 ,British Academy,CAR01050,2025-10-01,2027-09-30,1,10,2025,30,9,2027
+5786245,EP/Z003148/1,An integration of niche and demographic concepts to unravel range-wide population dynamics under climate change,UK Research and Innovation/ Marie Sklodowska Curie Actions,CBR01690,2025-06-01,2027-05-31,1,6,2025,31,5,2027
+5951255,,Johansson Senior Research Fellowship in Contested Conservation,Oppenheimer Generations Research and Conservation,CBR01700,2025-04-01,2031-03-31,1,4,2025,31,3,2031
+5980256,URF\R1\251863,Investigating the role of sulfiredoxin enzyme in plant oxidative stress tolerance,Royal Society,CBR01730,2026-01-01,2033-12-31,1,1,2026,31,12,2033
+6000250,URF\R1\251656,Lost landmarks: Investigating the impacts of turbidity on visually-guided navigation behaviour of wild reef fish,Royal Society,CBR01750,2026-06-01,2034-05-31,1,6,2026,31,5,2034
+5902246,30200801,Reconnecting the Web of Life: Digitally integrating science and art to reimagine Ecological Citizenship				 ,Engineering and Physical Sciences Research Council,CBR01790,2025-06-02,2026-06-01,2,6,2025,1,6,2026
+5986248,MRF-SF-MCTG-2024-152,Environmental contamination with drug resistant Escherichia coli and Salmonella spp by surrounding poultry farms in Kaduna state: Understanding the effect of farming practices on AMR and Public health.,Medical Research Foundation,CBR01830,2025-08-05,2026-01-04,5,8,2025,4,1,2026
+5741246,`,German Peasants War ,Gerda Henkel Stiftung,CDR02000,2025-05-01,2025-12-31,1,5,2025,31,12,2025
+5720245,,Spatial Transcriptomics of Atrophic Gastritis of different aetiology & Estimation of the potential of further malignant progression (STAGE),Stoneygate Trust,CFR01770,2025-04-01,2026-03-31,1,4,2025,31,3,2026
+5985246,IF25\100652,Political Afterlives: Kinmen’s War Dead and the Rethinking of Battlefield History and Contemporary Taiwan Strait Relations,British Academy,CKR00920,2026-03-01,2028-02-29,1,3,2026,29,2,2028
+5994263,RF-2025-196\6,"Ali ibn Abi Talib: Life, Teachings, and Eloquence of the Sage of Islam",Leverhulme Trust,CKR00940,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5778245,IES\R1\251309,Travel grant to support SLC7A1-BLV studies				 ,Royal Society,CMR00310,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5750253,INV-092545,Placenta Health Project - high throughput platform to shortlist compounds				 ,Gates Foundation,CMR00320,2025-07-16,2026-02-28,16,7,2025,28,2,2026
+5919245,CCLGA 2025 17 Elkins,Discovery and validation of FAM111A inhibitors for cancers dependent upon the ALT-telomere pathway				 ,Little Princess Trust,CMR00330,2025-10-01,2026-06-30,1,10,2025,30,6,2026
+5936250,,Advancing stem cell therapies ,Leukaemia & Myeloma Research UK Ltd,CMR00340,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5877252,ARUK-RF2024-003,Deciphering the role of Alzheimer's genetics in microglial motility through high throughput screens				 ,Alzheimer’s Research UK,CMR00350,2026-01-05,2029-01-04,5,1,2026,4,1,2029
+5958246,101221086,Role of CD1c-reactive T cells and lipid antigens in post-streptococcal disease				 ,European Commission,CNR00210,2025-10-01,2030-09-30,1,10,2025,30,9,2030
+5882248,,Why can't I read your emotions? Interrogating pathways to emotion recognition difficulties,Experimental Psychology Society,CQR03130,2025-04-21,2026-04-20,21,4,2025,20,4,2026
+5863245,,CLOSED-LOOP NON-INVASIVE CEREBELLAR STIMULATION.,Raynor Cerebellum Project,CQR03140,2025-07-01,2030-06-30,1,7,2025,30,6,2030
+5872245,101200389,A novel evolutionary perspective on language: The advantage of arbitrariness and roots of discreteness,European Commission,CQR03160,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5902247,101226908,"Perception of materials, objects and spaces through active EXPLORAtion				 ",European Commission,CQR03170,2026-02-01,2030-01-31,1,2,2026,31,1,2030
+5981253,,Public Habermas Machine - A Proposal,Cooperative AI Foundation,CQR03210,2025-09-25,2027-01-01,25,9,2025,1,1,2027
+5979246,ERC-2025-STG,Neural algorithms and representations of flexible behaviour,European Commission,CQR03220,2025-11-01,2030-10-31,1,11,2025,31,10,2030
+5999252,,Developing Healthy Minds. Centre,Paul Foundation,CQR03240,2025-10-01,2030-09-30,1,10,2025,30,9,2030
+5959246,101198904,Dimensionality of the human phenome				 ,European Commission,CSR00810,2025-11-01,2030-10-31,1,11,2025,31,10,2030
+5990247,RE25184,"Between deception and dissent: regulating unproven, disproven, or misleading health-related claims				 ",Wellcome Trust,CSR00830,2025-05-01,2031-04-30,1,5,2025,30,4,2031
+5990245,3085559,Transdisciplinary Antimicrobial Resistance Genomics network (TARGet)				 ,UK Research and Innovation,CSR00840,2024-08-01,2028-07-31,1,8,2024,31,7,2028
+6001245,221283/A/20/Z,Equity & difference: Deconstructing gender in health research for women				 ,Wellcome Trust,CSR00850,2025-01-01,2026-04-30,1,1,2025,30,4,2026
+6009246,SRG25\250939,Administering the Algorithms: Mass Preferences for the Global Governance of Artificial Intelligence,British Academy,CTR01320,2025-09-22,2027-09-21,22,9,2025,21,9,2027
+5947248,,Structural Change and Economic (STEG) 2025,Centre for Economic Policy Research,CUR01242,2025-03-01,2026-03-31,1,3,2025,31,3,2026
+5848245,SUB000502,The Economics of Grid Expansion in Burundi				 ,The Weiss Fund for Research in Development Economics at the University of Chicago,CUR01540,2025-05-01,2027-04-30,1,5,2025,30,4,2027
+5981254,MR/Z505717/1,Protocol development and feasibility study for the Elevated Child Lead Interagency Prevalence Study (ECLIPS),Medical Research Council,CUR01580,2025-01-01,2026-12-31,1,1,2025,31,12,2026
+5419228,GRA000182,Systematic Review of Effective Interventions and Practices for Parents Experiencing Complex and Multiple Needs				 ,Foundations - What Works Centre for Children & Families,CVR01170,2023-09-07,2024-09-30,7,9,2023,30,9,2024
+5756249,,Global Living Systematic Review: What works to prevent childhood sexual violence				 ,Sexual violence research initiative (SVRI),CVR01340,2025-06-01,2026-12-31,1,6,2025,31,12,2026
+5986250,INV-092240,Phase 1: Delaying marriage and improving adolescent SRH in Ethiopia				 ,Gates Foundation,CVR01360,2025-10-14,2026-05-31,14,10,2025,31,5,2026
+5914247,101163141,DIVREP - Diverging patterns of reproductive behaviour within countries across the globe				 ,European Commission,CYR00770,2025-07-01,2030-06-30,1,7,2025,30,6,2030
+6008250,Dr OZAN AKSOY / FR-000024751,Evaluating the Fundamental British Values initiative of the DfE				 ,Nuffield Foundation,CYR00790,2025-09-01,2027-09-30,1,9,2025,30,9,2027
+6008248,UKRI2610,UKRI Metascience AI Early Career Fellowship				 ,UK Research and Innovation,CYR00800,2025-09-30,2027-09-29,30,9,2025,29,9,2027
+5999251,12483648,LSST Phase C - Edinburgh Transfer,Science and Technology Facilities Council,DBR01251,2024-04-01,2027-03-31,1,4,2024,31,3,2027
+5931252,101058677,Neuro(Minorities) Science				 ,European Commission,DBR01590,2025-06-16,2026-01-16,16,6,2025,16,1,2026
+5946246,ST/Y006100/1,"DARA Development in Africa with Radio Astronomy, Phase 3",Science and Technology Facilities Council,DBR01630,2024-02-01,2027-03-31,1,2,2024,31,3,2027
+5733253,308914/Z/23/Z,Bridging Research on Environmental Attribution and Health Equity (BREATHE),Wellcome Trust,DCR01440,2025-03-01,2028-02-29,1,3,2025,29,2,2028
+5986258,UKRI1023,MACLOUD (MArine CLOUD Brightening),Natural Environment Research Council,DCR01480,2025-04-01,2029-01-31,1,4,2025,31,1,2029
+5762245,MR/Z50628X/1,High resolution molecular profiling platform to investigate the role of tumour microbiota in anti-tumour immunity				 ,Medical Research Council,DFR10270,2025-01-01,2027-07-31,1,1,2025,31,7,2027
+5817245,RG.NCAS.134875,NetDRIVE2 - Network for sustainable Digital Research Infrastructure Vision and Expertise,Natural Environment Research Council,DFR10900,2025-01-01,2028-03-31,1,1,2025,31,3,2028
+5734245,EP/Y036484/1,NWTF2 - MSBS,Engineering and Physical Sciences Research Council,DFR11040,2024-07-01,2030-06-30,1,7,2024,30,6,2030
+5927250,RF-2425-24-328,Information-Theoretic Detection of AI-Generated Steganography and Misinformation for National Security (AIGenSt)				 ,Royal Academy of Engineering,DFR11050,2025-09-01,2030-08-31,1,9,2025,31,8,2030
+5739245,FIARG006,UniBatt Faraday ACES e-mobility,Faraday Institution,DFR11060,2025-07-01,2026-09-30,1,7,2025,30,9,2026
+5750255,PLP-2024-284,Philip Leverhulme Prize for Physics..				 ,Leverhulme Trust,DFR11080,2025-09-01,2028-08-31,1,9,2025,31,8,2028
+5775245,FIRG084,Multi-Scale Modelling extension,Faraday Institution,DFR11100,2025-04-01,2026-03-31,1,4,2025,31,3,2026
+5815245,101204808,Synergistic integration and efficient operation of thermochemical energy storage-assisted magnesium hydrides-based hydrogen storage systems				 ,European Commission,DFR11130,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5876249,,AI-driven fluency enhancer app for public speaking: SpeechMate				 ,Dominic Barker Trust,DFR11170,2025-06-16,2026-06-15,16,6,2025,15,6,2026
+5908245,WT 13427346,Benchmarking Quantum Advantage,Engineering and Physical Sciences Research Council,DFR11230,2023-10-30,2025-03-31,30,10,2023,31,3,2025
+5924246,ICA\R1\251125,Development of a Genetic Algorithm–Driven Optimization Framework for High-Performance Hypersonic Thermal Protection Systems				 ,Royal Society,DFR11260,2025-10-01,2028-09-30,1,10,2025,30,9,2028
+5936247,25GRO-PG12-0850,Soft-robot haptics embodied virtual targeted rehabilitation for Spinal muscular atrophy: Proof-of-concept				 ,Muscular Dystrophy UK,DFR11290,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+6000254,101248198,Resilient Temperature- and Pressure-Sensitive Paints for Hyperspectral Imaging,European Commission,DFR11320,2026-01-01,2027-06-30,1,1,2026,30,6,2027
+5964256,FIRG091,Formation and Ageing of Sustainable Battery technologies FAST,Faraday Institution,DFR11360,2025-10-01,2028-09-30,1,10,2025,30,9,2028
+5994259,EP/Z53285X/1,Advanced metrology hub for sustainable manufacturing,Engineering and Physical Sciences Research Council,DFR11370,2024-09-02,2031-09-01,2,9,2024,1,9,2031
+5985271,56723,Efficient data centre cooling from renewable power using thermal energy storage,Engineering and Physical Sciences Research Council,DFR11430,2025-10-01,2026-03-31,1,10,2025,31,3,2026
+6004246,EP/X040518/1,Cheddar Sandpit- Embedding Carbon Awareness into Next Generation Telecom  Networks,Engineering and Physical Sciences Research Council,DFR11470,2025-08-01,2026-03-31,1,8,2025,31,3,2026
+6011253,UKRI2867,Chiplet-Guard: Proactive Threat Detection for Efficient and Interoperable Chiplet Security,Engineering and Physical Sciences Research Council,DFR11570,2026-01-01,2028-12-31,1,1,2026,31,12,2028
+5752248,IES\R1\251617,Geothermal exploration using next generation geophysics				 ,Royal Society,DGR02340,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5951256,Dorothy Hodgkin Fellowship 202,"Elucidating the fluid pathways beneath volcanoes through micro-seismic signals - Sacha Lapin, Dorothy Hodgkin Fellowship 2024",Royal Society,DGR02380,2025-10-01,2033-09-30,1,10,2025,30,9,2033
+5964249,IEC\R3\243064,Understanding the role of phase changes in volcanic eruption plume dynamics: a joint experimental and modelling approach				 ,Royal Society,DGR02390,2025-07-01,2027-12-31,1,7,2025,31,12,2027
+5994262,NIF\R1\252407,DinoNNet: dinosaur macroevolution modeling through neural networks,Royal Society,DGR02420,2027-01-01,2028-12-31,1,1,2027,31,12,2028
+5980258,RGS\R2\242559,Experimental investigation of wind shear impacts on volcanic plume dynamics,Royal Society,DGR02430,2025-07-01,2026-09-30,1,7,2025,30,9,2026
+5868245,ICRF-2526-9-159,UK Intelligence Community Postdoctoral Research Fellowships 2025				 ,Royal Academy of Engineering,DHR02270,2025-10-01,2027-09-30,1,10,2025,30,9,2027
+5863248,RPG-2025-277,Shining a light on supramolecular amino acid transport				 ,Leverhulme Trust,DHR02280,2026-04-01,2029-03-31,1,4,2026,31,3,2029
+5982251,NIF\R1\252350,Heterodinuclear Lanthanide Complexes as Tunable Molecular Spin Qubit Candidates,Royal Society,DHR02290,2026-01-19,2028-01-18,19,1,2026,18,1,2028
+6007247,PLP-2025-180,Phillip Leverhulme Prize				 ,Leverhulme Trust,DHR02310,2026-10-01,2029-09-30,1,10,2026,30,9,2029
+5994252,101219185 - PREDICT,Photoelectrochemical CO2 Reduction Enhanced by Device Integration and Computational Techniques,European Commission,DHR02340,2025-11-01,2029-10-31,1,11,2025,31,10,2029
+5756246,EP/X527257/1,Sir Henry Royce Institute for Advanced Materials - Recurrent element Yr10,Engineering and Physical Sciences Research Council,DJR01028,2025-04-01,2027-03-31,1,4,2025,31,3,2027
+5774245,FIRG090,Next Generation Electrodes Phase 3,Faraday Institution,DJR01952,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5723245,EP/Z533208/1 RES922517,Integrated Quantum Networks (IQN ) Research Hub,Engineering and Physical Sciences Research Council,DJR03190,2024-12-01,2029-11-30,1,12,2024,30,11,2029
+5865246,Ref: 56751 / UKRI982,APP56820: UK Multidisciplinary Centre for Neuromorphic Computing				 ,Engineering and Physical Sciences Research Council,DJR03210,2025-06-01,2029-05-31,1,6,2025,31,5,2029
+5807245,EPZ2699063,National Community of Practice for Materials Science and Engineering Research Technical Professionals				 ,Engineering and Physical Sciences Research Council,DJR03220,2024-04-01,2028-03-31,1,4,2024,31,3,2028
+5957245,UKRI1661,APP49215: 3D printing of refractory alloys and oxygen update				 ,Engineering and Physical Sciences Research Council,DJR03230,2025-02-01,2028-01-31,1,2,2025,31,1,2028
+5938246,FIRG092,Accelerated Development of Next Generation Li-rich 3D Cathode Materials				 ,Faraday Institution,DJR03240,2025-10-01,2028-09-30,1,10,2025,30,9,2028
+5956246,RF2025/JG,Single-Molecular Qubits with Room-Temperature Optical Readout for Next-Generation Quantum Technologies				 ,Royal Commission for the Exhibition 1851,DJR03250,2025-10-01,2028-09-30,1,10,2025,30,9,2028
+5951245,RC2737,"""UKRI647: Bifunctional Perovskite Electrocatalysts for Efficient Seawater Electrolysis""				 ",Engineering and Physical Sciences Research Council,DJR03260,2025-10-01,2027-09-30,1,10,2025,30,9,2027
+5986246,EP/X527257/1,Bringing a Na-ion cathode material to market: scaling synthesis and assessment of market adoption				 ,Engineering and Physical Sciences Research Council,DJR03280,2025-05-01,2026-01-31,1,5,2025,31,1,2026
+6007246,TBC,ICP 5 Lightning Tree ,Engineering and Physical Sciences Research Council,DJR03290,2025-10-01,2026-02-28,1,10,2025,28,2,2026
+6007249,FISP006,From CAM to pack: building a prototype Na-ion SLI				 ,Faraday Institution,DJR03300,2025-10-01,2026-12-31,1,10,2025,31,12,2026
+5857245,UOB620331,BuildAir: a holistic framework to design safe built environments				 ,Medical Research Council,DKR01790,2024-09-01,2025-04-30,1,9,2024,30,4,2025
+5971245,RSWVF\25\R2\1028,Noise signatures in topological and quantum spin-liquids,Royal Society,DKR01800,2025-12-01,2027-11-30,1,12,2025,30,11,2027
+5967250,URF\R1\251290,David McMeekin URF 2024,Royal Society,DKR01810,2025-11-01,2033-10-31,1,11,2025,31,10,2033
+5896246,EP/Y035453/1,Please use DKT00310,Engineering and Physical Sciences Research Council,DKR01820,2024-07-01,2032-09-30,1,7,2024,30,9,2032
+5980251,,Binks Trust Donation - Dark Matter Research (Alan Barr)				 ,Binks Trust,DLR01350,2025-07-07,2027-01-06,7,7,2025,6,1,2027
+5727246,UKRI721,Time-resolved structural analysis of light-addressable drugs to enable next-generation photopharmacology,Biotechnology and Biological Sciences Research Council,DMR02470,2025-01-25,2028-01-24,25,1,2025,24,1,2028
+5721249,EP/Z536258/1,ORGANIC HETEROJUNCTION PHOTOCATALYSTS FOR SOLAR-DRIVEN GREEN HYDROGEN SYNTHESIS FROM WATER,Engineering and Physical Sciences Research Council,DMR02510,2025-06-01,2027-05-31,1,6,2025,31,5,2027
+5967251,mt-REMs - 101200375,Deconvoluting Signaling Activities of Mitochondrial-derived Reactive Metabolites with Unparalleled Depth and Spatiotemporal Precision,European Commission,DMR02530,2025-12-01,2030-11-30,1,12,2025,30,11,2030
+5966245,Li-PIEs 101203599,Li-PIEs - Ketaki Samanta ,European Commission,DMR02540,2025-10-06,2027-10-05,6,10,2025,5,10,2027
+5988245,101220769,Discreet Organic Superluminophores,European Commission,DMR02550,2026-01-01,2030-12-31,1,1,2026,31,12,2030
+6000245,WT 11483373,Supporting the OpenMM Community-led Development of Next-Generation Condensed Matter Modelling Software,Engineering and Physical Sciences Research Council,DMR02560,2022-11-01,2026-01-21,1,11,2022,21,1,2026
+6003245,UKRI2365,Fluxionality-Induced Enantiomerisation in Ligand Design,UK Research and Innovation/ European Research Council,DMR02580,2025-07-01,2030-06-30,1,7,2025,30,6,2030
+5923245,ELECTROSOL - 101199352,ERC				 ,European Commission,DNR01500,2025-10-01,2030-09-30,1,10,2025,30,9,2030
+5971248,NIF\R1\254124,Phase diagram of lattice thermal conductivity in solid ice,Royal Society,DNR01510,2025-12-01,2027-11-30,1,12,2025,30,11,2027
+5834246,ST/Y004329/1,Determination of Absolute Neutrino Mass Using Quantum Technologies PDRA extension				 ,Science and Technology Facilities Council,DTR00090,2025-04-01,2025-09-30,1,4,2025,30,9,2025
+5772245,EM-2025-030,Seeking Infinity: Mystics in the Modern World				 ,Leverhulme Trust,DXR00480,2025-10-01,2026-06-30,1,10,2025,30,6,2026
+5877247,SRG2425\251626,Eliciting language-specific signatures for expertise in the human brain				 ,British Academy,E1R00490,2025-09-01,2027-02-28,1,9,2025,28,2,2027
+5739248,101208364,On the prosodic Interface: Towards the typology of prosody in tonal language,European Commission,E1R00500,2025-10-01,2027-09-30,1,10,2025,30,9,2027
+5739246,101212272,Switch reference: Implications of Amazonian languages for memory and planning,European Commission,E1R00510,2025-08-01,2027-07-31,1,8,2025,31,7,2027
+5771246,101167219,"PAAL: Phonological cognisance and allied linguistic representations: acquisition, bilingualism, change and script				 ",European Commission,E1R00520,2025-09-01,2031-08-31,1,9,2025,31,8,2031
+5879245,RPG-2025-064,"Modelling coreference resolution across syntax, semantics, and discourse",Leverhulme Trust,E1R00530,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5994251,1245672,Linguistic aspects of managing face-threats in weight loss advice delivery in primary care				 ,European Commission,E1R00540,2025-06-01,2027-05-31,1,6,2025,31,5,2027
+5809245,101206436,S-IRLum ,European Commission,EBR01010,2025-08-01,2027-07-31,1,8,2025,31,7,2027
+5840246,101199216,"""SAHUD: Unity and diversity: a relational investigation of the ethnographic, rock art and excavated archaeological evidence across the breadth of southern African hunter-gatherers""				 ",European Commission,EBR01020,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+5724248,101166850,MEMELAND,European Commission,EBR01030,2025-07-01,2031-06-30,1,7,2025,30,6,2031
+5994257,VP1-2025-022,Virtual Environment for Archaeological Chronological and Spatial Analysis (VEACSA),Leverhulme Trust,EBR01050,2026-08-20,2028-02-19,20,8,2026,19,2,2028
+4933179,GRA000178,Assessing the feasibility of a supplementary health assessment measure for young people in residential and foster care,Foundations - What Works Centre for Children & Families,EPR01950,2023-03-01,2025-08-31,1,3,2023,31,8,2025
+5750251,,Intergenerational Mobility and Higher Education Internationally – A comparative perspective,Sutton Trust,EPR02300,2025-01-01,2025-12-31,1,1,2025,31,12,2025
+5874245,PFSS25\250031,From Access to Inclusion: Mapping Social and Spatial Dynamics in Academically Selective Institutions				 ,British Academy,EPR02320,2025-09-01,2028-08-31,1,9,2025,31,8,2028
+5980245,EDO/FR-000025762,The efficacy and feasibility of SleepBoost: better sleep for better language,Nuffield Foundation,EPR02360,2025-08-01,2028-07-31,1,8,2025,31,7,2028
+5970252,HDRUK2025.0456,Improving Transparency Around Linkage Outputs (ITALO) Interest Group,UK Research and Innovation,EPR02370,2025-10-06,2027-03-31,6,10,2025,31,3,2027
+5961251,,Horizontal gene transfer in flowering plants,Natural Environment Research Council,GCR00010,2026-01-01,2028-12-31,1,1,2026,31,12,2028
+5994260,ECF-2025-127,The Native Readymade: Capitalism and Contemporary Indigenous Art,Leverhulme Trust,GPR00190,2026-05-01,2029-04-30,1,5,2026,30,4,2029
+5986249,Seedcorn2025\100359,Exploring a Novel Alpha-Synuclein Isoform for Therapeutic Control of Its Expression in Parkinson's Disease Induced Pluripotent Stem Cells				 ,Rosetrees CIO,H5R02320,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5991258,7198 - ARUK-RADF2025-008,Defining the role of neurotropic viruses in Alzheimer’s disease pathology,Alzheimer’s Research UK,H5R02330,2026-03-01,2031-02-28,1,3,2026,28,2,2031
+6000251,URF\R1\251675,Why do we get sick? The evolutionary origins of genetic risk for common disease,Royal Society,H5R02340,2025-10-01,2033-09-30,1,10,2025,30,9,2033
+5974251,AF- NDPH – 001/ 2025,Healthy Sierra Leone,Gates Foundation,H6R01050,2024-10-01,2026-09-30,1,10,2024,30,9,2026
+5985251,25/0006885,Determining SC-islet function from glucose metabolism to insulin secretion				 ,Diabetes UK,H7R01430,2025-10-01,2025-09-30,1,10,2025,30,9,2025
+5839246,MR/Y019466/1,Developing an infection-blocking pan-coronavirus vaccine				 ,Medical Research Council,HBR05640,2024-07-01,2027-02-28,1,7,2024,28,2,2027
+5877251,101203605,Sink-related cleaning practices to prevent transmission of pathogens in healthcare settings				 ,European Commission,HBR05660,2025-09-01,2027-08-31,1,9,2025,31,8,2027
+6012246,,Jenner Investigator Allowance 2024-2025				 ,Jenner Vaccine Foundation,HCR01525,2025-08-01,2026-07-31,1,8,2025,31,7,2026
+5804245,,Delivering Prime-Boost-Boost immunisation with a single injection				 ,Engineering and Physical Sciences Research Council,HCR02250,2025-09-01,2026-06-30,1,9,2025,30,6,2026
+5847247,,MRC-IAA – Characterising the immune response to pneumococcal vaccination in older people to inform a clinical trial assessing whether granulocyte-macrophage colony-stimulating factor (GM-CSF) can augment vaccine efficacy				 ,Medical Research Council,HCR02260,2025-04-01,2026-03-31,1,4,2025,31,3,2026
+5985247,,Evaluation of analytical assays for stability testing of VLP vaccines				 ,Engineering and Physical Sciences Research Council,HCR02280,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+6012255,,Evaluating the use novel adjuvants to improve the efficacy of a novel gonococcal Outer Membrane Vesicle vaccine,Medical Research Council,HCR02290,2025-11-01,2026-04-30,1,11,2025,30,4,2026
+5743247,INV-088162,Placenta Health Project - Mitochondria model,Gates Foundation,HER02010,2025-07-01,2027-12-31,1,7,2025,31,12,2027
+5876247,,Developing a vaccine to prevent ovarian cancer: Optimizing the vehicle,Ovarian Cancer Action,HER02030,2025-09-01,2028-08-31,1,9,2025,31,8,2028
+5887245,UNS143244,"Assessment of biological vulnerability and effects of extreme heat on maternal, fetal and newborn health: implications for policy and action.",Wellcome Trust,HER02040,2024-06-01,2027-05-31,1,6,2024,31,5,2027
+5741249,,Funding to support a pilot study of electrical nerve simulation to help head and neck cancer patients recover their shoulder function after neck dissection surgery				 ,Oracle Cancer Trust,HFR07140,2025-10-01,2028-05-01,1,10,2025,1,5,2028
+5985269,BCRT/5818,Sample collection Infrastructure Grant,Bone Cancer Research Trust,HFR07300,2026-01-01,2026-12-31,1,1,2026,31,12,2026
+5978245,101164162,Metal-Induced Energy Transfer based Electrometry and Nanometry: Dissecting Electrostatic Phenomena in Biological Processes,European Commission,HFR07310,2025-10-01,2030-09-30,1,10,2025,30,9,2030
+5990248,Versus Arthritis 23320,"Musculoskeletal Epidemiology Versus Arthritis - Better lives, Safer journey				 ",Versus Arthritis,HFR07340,2025-07-01,2030-06-30,1,7,2025,30,6,2030
+6012249,INV-094240,Improving data-driven understanding and management of HMB in South Asia & sub-Saharan Africa				 ,Gates Foundation,HFR07380,2025-11-11,2027-08-31,11,11,2025,31,8,2027
+5929247,CF-2024-M-2-\114,Targeting the bone stroma to combat skeletal malignancies,Rosetrees CIO,HJR02101,2024-11-01,2028-06-30,1,11,2024,30,6,2028
+5741248,MA-TIA23-002,Pan Prostrate Cancer Group Initiative				 ,Prostate Cancer UK,HJR03260,2024-07-01,2027-06-30,1,7,2024,30,6,2027
+5738246,,Engineering human regulatory T cells with a universal adaptor for programmable antigen targeting				 ,Oxford Transplant Foundation,HJR03520,2025-05-06,2026-05-05,6,5,2025,5,5,2026
+5838246,PO-127832,Investigating the molecular and cellular mechanisms of Sentinel Skin Flap monitoring in Lung Transplantation.,Royal College of Surgeons of England,HJR03560,2025-06-05,2027-06-04,5,6,2025,4,6,2027
+5867245,707503,Germline genomic and clinical predictors of prostate cancer outcomes and treatment toxicity in the ProtecT randomized trial				 ,Prostate Cancer Foundation,HJR03570,2024-11-12,2025-11-11,12,11,2024,11,11,2025
+5871248,,Impact of donor age and type on concentration of senescence cells in kidney allografts and plasma				 ,Oxford Transplant Foundation,HJR03590,2025-05-06,2026-05-05,6,5,2025,5,5,2026
+5884245,,Investigating molecular features of post-HIFU treated prostate cancer recurrence				 ,The Urology Foundation,HJR03600,2025-08-15,2027-02-15,15,8,2025,15,2,2027
+5936251,,Lymph Liquid Biopsy for Early Melanoma Risk Stratification: A Proof-of-Concept Study				 ,BASO-The Association for Cancer Surgery,HJR03620,2025-09-01,2026-08-31,1,9,2025,31,8,2026
+5967248,1468 April 2025,Investigating molecular features of post-HIFU treated prostate cancer recurrence.				 ,Oxfordshire Health Service Research Comm,HJR03650,2025-08-26,2028-08-25,26,8,2025,25,8,2028
+6000249,2381946,PRONOEA: Targeting IRE1 activity as differentiation therapy to prevent acquired treatment resistance in prostate cancer				 ,CRIS Cancer Foundation,HJR03690,2025-11-16,2028-11-15,16,11,2025,15,11,2028
+6006252,TPP-24100009,The role of NRF2 and caspase 1 in recovery from ischaemia-reperfusion injury: a single-cell transcriptomic study of human kidneys subject to ex-situ normothermic machine perfusion.,Royal College of Surgeons of England,HJR03700,2025-04-08,2027-04-07,8,4,2025,7,4,2027
+5741245,,The glue that holds the pieces together: Unlocking Cognitive Health in Psychotic Disorders				 ,Wellcome Trust,HMR06530,2025-04-01,2030-03-31,1,4,2025,31,3,2030
+5954246,Wang/Oct23/2324,Targeting aberrant intron retention in amyotrophic lateral sclerosis,Motor Neurone Disease Association,HMR06600,2025-07-01,2027-06-30,1,7,2025,30,6,2027
+5980247,NU-016746,Fasciculation IN Amyotrophic Lateral Sclerosis Using MUMRI (FINALSUM)				 ,LifeArc,HMR06670,2025-04-03,2025-12-31,3,4,2025,31,12,2025
+5981252,,Developing a base editing treatments for PMM2-CDG,CDG UK,HMR06680,2025-11-01,2026-11-01,1,11,2025,1,11,2026
+5996245,,Inflammatory Neuropathy Research				 ,Inflammatory Neuropathies UK,HMR06710,2025-07-01,2025-12-31,1,7,2025,31,12,2025
+6007255,,Long term follow-up of choroideremia patients receiving bilateral retinal gene therapy,Choroideremia Research Foundation,HMR06720,2025-06-01,2028-05-31,1,6,2025,31,5,2028
+5839245,100482.R.149,Developing synthetic cohorts for in silico vaccine trials,Medical Research Council,HNR03950,2025-06-01,2025-11-30,1,6,2025,30,11,2025
+5822245,UKRI432,Targeting RIPR: a protein central to host cell invasion in Plasmodium knowlesi and Plasmodium vivax two neglected human malaria parasites.,Medical Research Council,HNR03970,2025-07-01,2028-06-30,1,7,2025,30,6,2028
+5989245,,Programme of work previously funded by USAID/PATH,Calleva Foundation,HNR03980,2025-05-23,2029-12-31,23,5,2025,31,12,2029
+5964253,BB/Z516934/1,"Quiescence to emergence: Does nairovirus diversity loss increase disease transmission, severity and the risk of emergence?				 ",Biotechnology and Biological Sciences Research Council,HNR04020,2025-01-01,2028-12-31,1,1,2025,31,12,2028
+5968251,,Developing new cell models for brain tumours which use the Alternative Lengthening of Telomeres pathway				 ,Association of Physicians of Great Britain and Ireland,HNR04060,2025-08-04,2026-08-03,4,8,2025,3,8,2026
+5964251,101190695,Optimising a Deployable High Efficacy Multi-Stage Vaccine for Plasmodium falciparum Malaria: 2nd Generation Malaria Vaccine Consortium				 ,European Commission,HNR04070,2025-09-08,2030-09-07,8,9,2025,7,9,2030
+5986262,Agreement dated 26/08/20,Interrogating TCF3::HLF ALL initiation and maintenance at single-cell resolution,Kaiya Foundation,HNR04080,2025-09-01,2026-08-31,1,9,2025,31,8,2026
+5998263,INV-094174,High-throughput Vx serology & parasite PCR in multi-stage Pf field trial,Gates Foundation,HNR04110,2025-11-03,2027-10-31,3,11,2025,31,10,2027
+5877245,PA8486,FenDep: Using fenfluramine to test the serotonin deficiency theory of depression				 ,Medical Research Council,HQR03810,2025-04-01,2028-03-31,1,4,2025,31,3,2028
+5983245,UKRI1239,Greening the Indoors: transformation of indoor environments in a changing climate,Engineering and Physical Sciences Research Council,HQR03900,2025-10-06,2027-10-05,6,10,2025,5,10,2027
+5728249,KF25\100429,Politics of Just Transitions on Indian Streets: A Longitudinal Perspective				 ,British Academy,JQR00240,2025-04-01,2027-03-31,1,4,2025,31,3,2027
+5748245,EP-2023-ARP-03,Popular to Popular Transport Integration in Sub Saharan Africa: Case of Rwanda and Ghana (POINT)				 ,Volvo Research and Educational Foundations,JQR00270,2025-01-01,2027-12-31,1,1,2025,31,12,2027
+5909247,UKRI2825,Global Talent Fund UKRI2825				 ,UK Research and Innovation,JTR00140,2025-10-01,2030-09-30,1,10,2025,30,9,2030
+5729246,ES/Y003314/1,SLP_ESRC_Making the evidence count: Climate Science in the Courtroom,Economic and Social Research Council,LDR01620,2024-10-01,2027-09-30,1,10,2024,30,9,2027
+5938245,ECF-2025-369,Chokepoints and Climate: The Geoeconomics of Transitioning to Net-Zero,Leverhulme Trust,LER01640,2025-09-01,2028-08-31,1,9,2025,31,8,2028
+5915245,2505-11218,Oxford Net Zero Regulation and Policy Hub: Advancing Effective Regulation and Policy for Net Zero				 ,Children's Investment Fund Foundation (UK),LER01670,2025-07-01,2028-06-30,1,7,2025,30,6,2028
+6006248,INV-094978,Providing economic advice to partner governments,Gates Foundation,LER01700,2025-11-21,2028-12-31,21,11,2025,31,12,2028
+6008245,VP1-2025-004,Visiting Professorship - Lisa Eklund,Leverhulme Trust,M3R00920,2026-09-01,2027-08-31,1,9,2026,31,8,2027
+5958245,101171287,"Diversification: Causes, Consequences, and Welfare Effects (DICACO)",European Commission,MQR01300,2025-06-01,2030-05-31,1,6,2025,31,5,2030
+5951252,,Oral delivery of Adenovirus vector vaccines,Engineering and Physical Sciences Research Council,PSR00450,2025-07-01,2026-06-30,1,7,2025,30,6,2026
+5961248,SRG25\251057,Voltaire Iconography Database,British Academy,VFR00080,2025-10-01,2026-09-30,1,10,2025,30,9,2026
+5955245,ECF-2025-231,Building Environmental Sustainability through Intercultural Education				 ,Leverhulme Trust,VGR01460,2025-11-01,2028-10-31,1,11,2025,31,10,2028

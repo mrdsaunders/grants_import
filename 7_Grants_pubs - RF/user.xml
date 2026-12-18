@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:api="http://www.symplectic.co.uk/publications/api">
+    <api:schema-version>5.5</api:schema-version>
+    <category scheme="http://www.symplectic.co.uk/publications/atom/feeds/" term="item" label="Item"/>
+    <id>tag:elements@oxford,6.16.0:/secure-api/v5.5/feeds/users/13654</id>
+    <updated>2024-06-04T08:11:32.643+01:00</updated>
+    <generator uri="https://oxris.ox.ac.uk/" version="6.16.0">Symplectic Elements</generator>
+    <icon>https://oxris.ox.ac.uk:8091/secure-api/v5.5/symplectic.ico</icon>
+    <rights>This data is the property of the Organisation, and can only be used with permission.</rights>
+    <subtitle>This feed represents a single user.</subtitle>
+    <link type="application/atom+xml" rel="self" href="https://oxris.ox.ac.uk:8091/secure-api/v5.5/users/13654"/>
+    <title>SAUNDY, Dav</title>
+    <author>
+        <name>Symplectic Elements at Oxford PROD</name>
+    </author>
+    <entry>
+        <id>tag:elements@oxford,6.16.0:/secure-api/v5.5/users/13654</id>
+        <category scheme="http://www.symplectic.co.uk/publications/atom/entries/" term="item" label="Item"/>
+        <updated>2024-06-04T08:11:32.643+01:00</updated>
+        <link type="application/atom+xml" rel="alternate" href="https://oxris.ox.ac.uk:8091/secure-api/v5.5/users/13654"/>
+        <title>SAUNDY, Dav</title>
+        <content type="xhtml">
+            <div xmlns="http://www.w3.org/1999/xhtml">
+                <p>User</p>
+                <a href="https://oxris.ox.ac.uk:8091/secure-api/v5.5/users/13654/photo?type=profile">Photo</a>
+                <p>
+                    <a href="https://oxris.ox.ac.uk:8091/secure-api/v5.5/users/13654/relationships?detail=full">Relationships</a> with other data
+                </p>
+            </div>
+        </content>
+        <api:object category="user" id="13654" proprietary-id="admn3983" authenticating-authority="Webauth (Shibboleth)" username="admn3983" last-affected-when="2024-06-04T08:11:32.643+01:00" last-modified-when="2024-05-14T11:34:03.193+01:00" href="https://oxris.ox.ac.uk:8091/secure-api/v5.5/users/13654" created-when="2016-08-16T11:17:43.327+01:00" type-id="1" type-display-name="Person" type="person">
+            <!--User type 1 is "person"-->
+            <api:ever-approved>true</api:ever-approved>
+            <api:privacy-level>Public</api:privacy-level>
+            <api:privacy-level-locked>false</api:privacy-level-locked>
+            <api:is-public>true</api:is-public>
+            <api:allow-type-switching>true</api:allow-type-switching>
+            <api:is-current-staff>true</api:is-current-staff>
+            <api:photo href="https://oxris.ox.ac.uk:8091/secure-api/v5.5/users/13654/photo?type=profile" last-modified-when="2019-01-23T09:32:45.97+00:00"/>
+            <api:is-academic>false</api:is-academic>
+            <api:is-student>false</api:is-student>
+            <api:is-login-allowed>true</api:is-login-allowed>
+            <api:title>Mr</api:title>
+            <api:initials>DG</api:initials>
+            <api:last-name>SAUNDERS</api:last-name>
+            <api:first-name>DAVID, comma name</api:first-name>
+            <api:user-preferred-first-name>Dav</api:user-preferred-first-name>
+            <api:user-preferred-last-name>Saundy</api:user-preferred-last-name>
+            <api:email-address>david.saunders@admin.ox.ac.uk</api:email-address>
+            <api:primary-group-descriptor>RESEARCH SERVICES</api:primary-group-descriptor>
+            <api:arrive-date>2016-09-01</api:arrive-date>
+            <api:institutional-email-is-public>true</api:institutional-email-is-public>
+            <api:claimed>true</api:claimed>
+            <api:organisation-defined-data field-number="1" field-name="Division Affiliation">UNIVERSITY ADMINISTRATION AND SERVICES</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="2" field-name="Department Discovery">Research Services</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="3" field-name="College Affiliation">College Affiliation:</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="4" field-name="Job Description">RESEARCH SUPPORT</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="5" field-name="ORCID">0000-0001-9017-8627</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="6" field-name="Department Affiliation">RESEARCH SERVICES</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="7" field-name="Sub Unit Affiliation">KC RESEARCH SERVICES</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="8" field-name="College Discovery">College Discovery:</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="9" field-name="Student">Student:</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="10" field-name="Source">CoreManual</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="11" field-name="HESA Staff ID">HESA Staff ID:</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="12" field-name="Employee No">Employee No:</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="13" field-name="UOA">UOA:</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="14" field-name="REFCat14">4</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="15" field-name="Eligible">Eligible:</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="16" field-name="Return">Return:</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="17" field-name="REF Module User">REF Module User:</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="18" field-name="Employee No [BizTalk]">2363943</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="19" field-name="Date Modified [BizTalk]">2023-03-02T23:47:09.7698166+00:00</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="20" field-name="Admin notes">Text 1: In G20, Text 2: keep_data for continual access 5/12/22 MC</api:organisation-defined-data>
+            <api:organisation-defined-data field-number="21" field-name="Rights retention pilot"/>
+            <api:organisation-defined-data field-number="22" field-name="Date modified [Discovery script]">putImportTable script_20230106_18-24</api:organisation-defined-data>
+            <api:user-search-settings>
+                <api:default>
+                    <api:affiliation>"Oxford"</api:affiliation>
+                    <api:name>"Aveyard, P."</api:name>
+                    <api:start-date>2001-03-14</api:start-date>
+                </api:default>
+            </api:user-search-settings>
+            <api:records>
+                <api:record format="native" id="1728189" source-id="1" source-name="manual" source-display-name="Manual" id-at-source="E0121B58-10B3-4A70-870D-9D4CDA03AE5F">
+                    <api:native>
+                        <api:field name="addresses" type="address-list" display-name="Addresses">
+                            <api:addresses>
+                                <api:address type="mailing" privacy="public" iso-country-code="GB">
+                                    <api:line type="organisation">Oxford University</api:line>
+                                    <api:line type="suborganisation">Research Services, RSIM team</api:line>
+                                    <api:line type="street-address">5 Worcester Street</api:line>
+                                    <api:line type="city">Oxford</api:line>
+                                    <api:line type="zip-code">OX1 2BX</api:line>
+                                    <api:line type="country">United Kingdom</api:line>
+                                    <api:grid id="grid.4991.5" latitude="51.75344" longitude="-1.25401"/>
+                                </api:address>
+                            </api:addresses>
+                        </api:field>
+                        <api:field name="degrees" type="degree-list" display-name="Degrees">
+                            <api:degrees>
+                                <api:degree privacy="public">
+                                    <api:name>MA</api:name>
+                                    <api:institution iso-country-code="GB">
+                                        <api:line type="organisation">Birkbeck, University of London</api:line>
+                                        <api:line type="city">London</api:line>
+                                        <api:line type="country">United Kingdom</api:line>
+                                    </api:institution>
+                                    <api:start-date>
+                                        <api:day>1</api:day>
+                                        <api:month>9</api:month>
+                                        <api:year>1996</api:year>
+                                    </api:start-date>
+                                    <api:end-date>
+                                        <api:day>1</api:day>
+                                        <api:month>7</api:month>
+                                        <api:year>1998</api:year>
+                                    </api:end-date>
+                                </api:degree>
+                                <api:degree privacy="public">
+                                    <api:name>Postgraduate Diploma</api:name>
+                                    <api:institution iso-country-code="GB">
+                                        <api:line type="organisation">University of Nottingham</api:line>
+                                        <api:line type="city">Nottingham</api:line>
+                                        <api:line type="country">United Kingdom</api:line>
+                                    </api:institution>
+                                    <api:start-date>
+                                        <api:day>1</api:day>
+                                        <api:month>9</api:month>
+                                        <api:year>2006</api:year>
+                                    </api:start-date>
+                                    <api:end-date>
+                                        <api:day>1</api:day>
+                                        <api:month>8</api:month>
+                                        <api:year>2007</api:year>
+                                    </api:end-date>
+                                </api:degree>
+                                <api:degree privacy="public">
+                                    <api:name>BA (Hons)</api:name>
+                                    <api:institution iso-country-code="GB">
+                                        <api:line type="organisation">London Metropolitan University</api:line>
+                                        <api:line type="city">London</api:line>
+                                        <api:line type="country">United Kingdom</api:line>
+                                    </api:institution>
+                                    <api:start-date>
+                                        <api:day>1</api:day>
+                                        <api:month>9</api:month>
+                                        <api:year>1992</api:year>
+                                    </api:start-date>
+                                    <api:end-date>
+                                        <api:day>1</api:day>
+                                        <api:month>8</api:month>
+                                        <api:year>1995</api:year>
+                                    </api:end-date>
+                                </api:degree>
+                            </api:degrees>
+                        </api:field>
+                        <api:field name="email-addresses" type="email-address-list" display-name="Email addresses">
+                            <api:email-addresses>
+                                <api:email-address privacy="public">
+                                    <api:address>david.saunders@admin.ox.ac.uk</api:address>
+                                    <api:type>work</api:type>
+                                </api:email-address>
+                            </api:email-addresses>
+                        </api:field>
+                        <api:field name="institutional-appointments" type="academic-appointment-list" display-name="Institutional appointments">
+                            <api:academic-appointments>
+                                <api:academic-appointment privacy="public">
+                                    <api:institution iso-country-code="GB">
+                                        <api:line type="organisation">University of Oxford</api:line>
+                                        <api:line type="suborganisation">Research Services</api:line>
+                                        <api:line type="city">Oxford</api:line>
+                                        <api:line type="country">United Kingdom</api:line>
+                                    </api:institution>
+                                    <api:position>Research Information Officer</api:position>
+                                    <api:start-date>
+                                        <api:day>1</api:day>
+                                        <api:month>9</api:month>
+                                        <api:year>2016</api:year>
+                                    </api:start-date>
+                                </api:academic-appointment>
+                            </api:academic-appointments>
+                        </api:field>
+                        <api:field name="language-competencies" type="language-competency-list" display-name="Language competency">
+                            <api:language-competencies>
+                                <api:language-competency iso-language-code="spa" privacy="public">
+                                    <api:language>Spanish; Castilian</api:language>
+                                    <api:can-read>false</api:can-read>
+                                    <api:can-write>false</api:can-write>
+                                    <api:can-speak>true</api:can-speak>
+                                    <api:can-understand-spoken>false</api:can-understand-spoken>
+                                    <api:can-peer-review>false</api:can-peer-review>
+                                </api:language-competency>
+                                <api:language-competency iso-language-code="fre" privacy="public">
+                                    <api:language>French</api:language>
+                                    <api:can-read>false</api:can-read>
+                                    <api:can-write>false</api:can-write>
+                                    <api:can-speak>true</api:can-speak>
+                                    <api:can-understand-spoken>false</api:can-understand-spoken>
+                                    <api:can-peer-review>false</api:can-peer-review>
+                                </api:language-competency>
+                            </api:language-competencies>
+                        </api:field>
+                        <api:field name="overview" type="text" display-name="Overview">
+                            <api:text privacy="public">overview se</api:text>
+                        </api:field>
+                        <api:field name="personal-websites" type="web-address-list" display-name="Personal websites">
+                            <api:web-addresses>
+                                <api:web-address privacy="public">
+                                    <api:url>https://researchsupport.admin.ox.ac.uk/reporting/symplectic</api:url>
+                                    <api:type>company</api:type>
+                                    <api:label>Symplectic Elements at Oxford</api:label>
+                                </api:web-address>
+                                <api:web-address privacy="public">
+                                    <api:url>http://ffffffff/</api:url>
+                                    <api:label>dsfs</api:label>
+                                </api:web-address>
+                            </api:web-addresses>
+                        </api:field>
+                        <api:field name="phone-numbers" type="phone-number-list" display-name="Phone numbers">
+                            <api:phone-numbers>
+                                <api:phone-number privacy="public">
+                                    <api:number>01865 (2)89965</api:number>
+                                    <api:type>work</api:type>
+                                </api:phone-number>
+                            </api:phone-numbers>
+                        </api:field>
+                        <api:field name="research-interests" type="text" display-name="Research interests">
+                            <api:text privacy="public">research se</api:text>
+                        </api:field>
+                        <api:field name="teaching-summary" type="text" display-name="Teaching summary">
+                            <api:text privacy="public">Information Literacy - undergraduate level.</api:text>
+                        </api:field>
+                    </api:native>
+                </api:record>
+            </api:records>
+            <api:fields>
+                <api:field name="labels" type="keyword-list" display-name="labels">
+                    <api:keywords>
+                        <api:keyword scheme="c-geographic-focus">Iraq</api:keyword>
+                        <api:keyword scheme="for">210204 Museum Studies</api:keyword>
+                        <api:keyword scheme="sdg">4 Quality Education</api:keyword>
+                        <api:keyword scheme="sdg">9 Industry, Innovation and Infrastructure</api:keyword>
+                        <api:keyword scheme="availability">Collaborative projects</api:keyword>
+                        <api:keyword scheme="availability">Industry Projects</api:keyword>
+                        <api:keyword scheme="availability">Technical support</api:keyword>
+                        <api:keyword scheme="availability">Mentoring (short-term)</api:keyword>
+                        <api:keyword scheme="for">0806 Information Systems</api:keyword>
+                        <api:keyword scheme="for">080609 Information Systems Management</api:keyword>
+                        <api:keyword scheme="for">080608 Information Systems Development Methodologies</api:keyword>
+                        <api:keyword scheme="for">100504 Data Communications</api:keyword>
+                        <api:keyword scheme="c-geographic-focus">United Kingdom</api:keyword>
+                        <api:keyword scheme="c-geographic-focus">Spain</api:keyword>
+                        <api:keyword scheme="mesh">Information Dissemination</api:keyword>
+                        <api:keyword scheme="mesh">Information Management</api:keyword>
+                        <api:keyword scheme="mesh">Information Services</api:keyword>
+                        <api:keyword scheme="mesh">Management Information Systems</api:keyword>
+                        <api:keyword scheme="for">0104 Statistics</api:keyword>
+                    </api:keywords>
+                </api:field>
+            </api:fields>
+            <api:all-labels type="keyword-list">
+                <api:keywords>
+                    <api:keyword scheme="c-geographic-focus" origin="object-data">Iraq</api:keyword>
+                    <api:keyword scheme="for" origin="object-data">210204 Museum Studies</api:keyword>
+                    <api:keyword scheme="sdg" origin="object-data">4 Quality Education</api:keyword>
+                    <api:keyword scheme="sdg" origin="object-data">9 Industry, Innovation and Infrastructure</api:keyword>
+                    <api:keyword scheme="availability" origin="object-data">Collaborative projects</api:keyword>
+                    <api:keyword scheme="availability" origin="object-data">Industry Projects</api:keyword>
+                    <api:keyword scheme="availability" origin="object-data">Technical support</api:keyword>
+                    <api:keyword scheme="availability" origin="object-data">Mentoring (short-term)</api:keyword>
+                    <api:keyword scheme="for" origin="object-data">0806 Information Systems</api:keyword>
+                    <api:keyword scheme="for" origin="object-data">080609 Information Systems Management</api:keyword>
+                    <api:keyword scheme="for" origin="object-data">080608 Information Systems Development Methodologies</api:keyword>
+                    <api:keyword scheme="for" origin="object-data">100504 Data Communications</api:keyword>
+                    <api:keyword scheme="c-geographic-focus" origin="object-data">United Kingdom</api:keyword>
+                    <api:keyword scheme="c-geographic-focus" origin="object-data">Spain</api:keyword>
+                    <api:keyword scheme="mesh" origin="object-data">Information Dissemination</api:keyword>
+                    <api:keyword scheme="mesh" origin="object-data">Information Management</api:keyword>
+                    <api:keyword scheme="mesh" origin="object-data">Information Services</api:keyword>
+                    <api:keyword scheme="mesh" origin="object-data">Management Information Systems</api:keyword>
+                    <api:keyword scheme="for" origin="object-data">0104 Statistics</api:keyword>
+                </api:keywords>
+            </api:all-labels>
+            <api:relationships href="https://oxris.ox.ac.uk:8091/secure-api/v5.5/users/13654/relationships"/>
+            <api:user-identifier-associations user-id="13654" proprietary-id="admn3983" username="admn3983">
+                <api:user-identifier-association scheme="email-address" status="claimed" decision="always-me">david.saunders@admin.ox.ac.uk</api:user-identifier-association>
+                <api:user-identifier-association scheme="figshare-for-institutions-user-account-id" status="claimed" decision="always-me">admn3983</api:user-identifier-association>
+                <api:user-identifier-association scheme="orcid" status="claimed" decision="always-me">0000-0003-0508-7558</api:user-identifier-association>
+            </api:user-identifier-associations>
+        </api:object>
+    </entry>
+</feed>
